@@ -12,6 +12,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.0.7] — 2026-12-22
+
+- The live site moved to https://firetracker.stationops.io/ and the code moved to StationOperations/LongIslandFireTracker. README links now use the new address
+
 ## [v3.0.6] — 2026-12-22
 
 - The StationOps logo links to stationops.io and opens in a new tab
