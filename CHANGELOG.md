@@ -12,6 +12,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.0.8] — 2026-12-22
+
+- Reworded the note on fire lists that are missing some fires. It now reads "2 of 3 fires have details"
+
 ## [v3.0.7] — 2026-12-22
 
 - The live site moved to https://firetracker.stationops.io/ and the code moved to StationOperations/LongIslandFireTracker. README links now use the new address
@@ -78,7 +82,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - Fire lists: clicking a fire count opens the date and street of each fire behind it, on the Monthly Grid, Battalions/Divisions, Departments, In Progress and Compare tables and the In Progress month charts
 - Lists for several departments are grouped by department, a department's year is grouped by month, and long lists scroll inside the popup
 - On phones the list opens as a panel from the bottom of the screen
-- A * marks counts where the source lists fewer fires than it counts, with a "2 of 3 fires listed" note in the list
+- A * marks counts where some fires have no details, with a "2 of 3 fires listed" note in the list
 - Fires with a date but no address show "Address not listed"
 
 ## [v2.4.4] — 2026-12-06

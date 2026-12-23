@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v3.0.7**
+**Current version: v3.0.8**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -46,7 +46,7 @@ A sidebar lists the sections on wider screens. On phones a tab bar at the bottom
 | **Departments** | Sortable, searchable department table with per-year totals, averages, trends, peak years, and zero-fire year counts. The year in progress has its own yellow column and counts toward Total. Avg, Trend, Highest Yr and Zero Yrs use completed years only. Tapping a department's Total lists all of its fires, grouped by year. The Highest Yr column shows the year with the most fires, and the most recent of them when years tie. The Overview's Peak year and the Records tab follow the same rule |
 | **In Progress** | Live-year tracking with pace indicator (on track / ahead / behind last year, compared at the same point in the year), current month projection (fires so far plus the historical average for the days left), projected full-year totals based on historical averages, and range comparison against historical min/avg/max. A month still in progress (data updated before the month's last day) is shown in yellow on the charts and table. The projected year-end bar shows the fires so far as a solid fill inside the projection. The Department Breakdown table can be sorted by year total, latest month, above historical average, historical average, name, or battalion/division |
 | **Department logos** | Department patches appear beside the names in the Overview's Most active list, in the Overview's Recent fires list, in the Departments table, in the In Progress Department Breakdown table, on the Department Records tiles, in the Fire map's department box and at the top of a single department's fire list. Fire lists that open for a whole month or battalion show no logos. Logos are kept in `logos/` and keyed by department code in the `LOGO` map in index.html. A department without a logo shows its name alone |
-| **Fire lists** | Click any underlined fire count to see the date and street of each fire behind it. This works on the Monthly Grid, Battalions/Divisions, Departments, In Progress and Compare tables, and on the In Progress month charts. A month covering several departments is listed in date order with the department on each row. A full year covering several departments is grouped by department, and a department's full year is grouped by month. Long lists scroll inside the popup, and on phones the list opens as a panel from the bottom of the screen. A \* marks counts where the source lists fewer fires than it counts. County-wide year totals don't open a list |
+| **Fire lists** | Click any underlined fire count to see the date and street of each fire behind it. This works on the Monthly Grid, Battalions/Divisions, Departments, In Progress and Compare tables, and on the In Progress month charts. A month covering several departments is listed in date order with the department on each row. A full year covering several departments is grouped by department, and a department's full year is grouped by month. Long lists scroll inside the popup, and on phones the list opens as a panel from the bottom of the screen. A \* marks counts where some fires have no details. County-wide year totals don't open a list |
 | **Records** | All-time records for the county, individual departments, and each calendar month. Most Consistent is the department with the fewest zero-fire years, and among those the one with the highest count in its slowest year ("At least 8 fires every year since 2016"). All-Time Total and Most Fires All-Time include the year in progress. The other tiles use completed years only |
 | **Compare** | Side-by-side year-to-year comparison with monthly and battalion/division breakdowns |
 
@@ -94,9 +94,9 @@ Lists each fire behind the counts in `fires.json`, by county, year and departmen
 "720 Hempstead": [["11-11", "Duryea Place"], ["11-26", "Kensington Court"]]
 ```
 
-- Day `00` means the source gave no day.
-- An empty street means the source listed a date but no address.
-- A department and month never has more entries than its count in `fires.json`. It can have fewer when the source counts more fires than it lists, so the dashboard should mark those months as incomplete.
+- Day `00` means the day isn't known.
+- An empty street means the address isn't known.
+- A department and month never has more entries than its count in `fires.json`. It can have fewer when some fires have no details, so the dashboard should mark those months as incomplete.
 
 ### map.json
 
