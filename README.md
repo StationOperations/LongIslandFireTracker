@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v3.0.4**
+**Current version: v3.0.6**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -27,13 +27,12 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 - `map.json` — department shapes for the Fire map tab, loaded when the tab is opened
 - `tools/build-map.py` — rebuilds `map.json` from Census boundary files
 - `logos/` — department patches
-- `stationops-on-dark.svg`, `stationops-on-light.svg` — StationOps logo in the sidebar, for the night and day themes
-- `stationops-tagline-on-dark.svg`, `stationops-tagline-on-light.svg` — StationOps logo with its tagline, in the footer on phones
+- `stationops-tagline-on-dark.svg`, `stationops-tagline-on-light.svg` — StationOps logo with its tagline, for the night and day themes
 - `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` — home screen icon and name
 
 ## Layout and themes
 
-A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting. On phones, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name. The county switch in the top bar is a small map of Long Island. Tap Nassau or Suffolk on the map to switch, and the selected county is filled in orange. Switching counties keeps you on the tab you're viewing. On wider screens the bottom of the sidebar shows "In collaboration with" and the StationOps logo, then the version and the Data updated date. On phones the StationOps logo is at the top of the footer. Nassau's tap area reaches a little past the map's left edge and the county line so it's large enough to hit on a phone.
+A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting. On phones, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name. The county switch in the top bar is a small map of Long Island. Tap Nassau or Suffolk on the map to switch, and the selected county is filled in orange. Switching counties keeps you on the tab you're viewing. On wider screens the bottom of the sidebar shows "In collaboration with" and the StationOps logo, then the version and the Data updated date. On phones the StationOps logo is at the top of the footer. The logo links to https://stationops.io/ in a new tab. Nassau's tap area reaches a little past the map's left edge and the county line so it's large enough to hit on a phone.
 
 ## Tabs
 
