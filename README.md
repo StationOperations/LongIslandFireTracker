@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v3.1.0**
+**Current version: v3.1.1**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion or division, and department.
 
@@ -12,7 +12,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 2. Tap the **Share** button (box with an arrow pointing up) in the Safari toolbar.
 3. Scroll down and tap **Add to Home Screen**.
 4. Edit the name if desired (e.g. "LI Fire Tracker"), then tap **Add**.
-5. The app icon (a flame in a map pin) will appear on your Home Screen and launch in full-screen mode without the Safari browser chrome.
+5. The app icon (an orange flame) will appear on your Home Screen and launch in full-screen mode without the Safari browser chrome.
 
 > **Note:** Add to Home Screen only works in Safari on iOS. It will not appear as an option in Chrome or other iOS browsers.
 
@@ -31,13 +31,16 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 - `map-geo.json`, `roads/` — outlines and roads drawn behind the pins
 - `tools/build-locations.py` — rebuilds the pin map files from Census road files. `tools/location-fixes.json` holds hand fixes and `tools/location-report.csv` lists how every street was matched
 - `logos/` — department patches
-- `favicon.svg` — the tracker logo for the browser tab
+- `stationops-mark.svg` — the StationOps shield, used as the tracker logo in the menu, phone header and loading screen. Use the file as it is; don't redraw it
+- `favicon.svg`, `favicon-32.png` — the small version of the shield for the browser tab
 - `stationops-tagline-on-dark.svg`, `stationops-tagline-on-light.svg` — StationOps logo with its tagline, for the night and day themes
 - `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` — home screen icon and name
 
 ## Layout and themes
 
 A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting. On phones, where the sidebar is hidden, the top bar shows the logo, with "LI Fire Tracker" above the county name. The county switch in the top bar is a small map of Long Island. Tap Nassau or Suffolk on the map to switch, and the selected county is filled in red. Switching counties keeps you on the tab you're viewing. On wider screens the bottom of the sidebar shows "Powered by" and the StationOps logo, then the version and the Data updated date. On phones the StationOps logo is at the top of the footer. The logo links to https://stationops.io/ in a new tab. Nassau's tap area reaches a little past the map's left edge and the county line so it's large enough to hit on a phone.
+
+Colors and fonts are named once, at the top of the styles in `index.html`, with the same names as the StationOps app (`--card`, `--ink`, `--accent`, `--due` and so on). The charts read them too, so change a color there, not where it is used. Words, dates and big numbers use Barlow, all-caps labels use Barlow Condensed, and counts in tables use JetBrains Mono.
 
 ## Tabs
 

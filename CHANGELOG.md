@@ -12,6 +12,17 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.1.1] — 2026-12-26
+
+- The logo is now the full StationOps shield in the menu, phone header, loading screen and browser tab. The Home Screen icon is the orange flame again
+- Unfinished months, the year in progress, battalion names, averages and up/down numbers are easier to read, mostly on the day theme
+- Each battalion and division has its own clear line and bar color, with a color key beside its name in the table. Dashed lines mark the ones past the eighth
+- Charts follow the day and night themes. Fixed the Compare charts going blank after switching themes
+- Nothing on the site is smaller than 11px, and menus, buttons and year filters are easier to tap
+- Headings, dates and big numbers use Barlow, like the StationOps app. Counts in tables stay in JetBrains Mono
+- Colors are named once at the top of the styles, with the StationOps names
+- Removed the last of the old look: glow, gradient, colored stripes and emoji
+
 ## [v3.1.0] — 2026-12-26
 
 - Every department has its own page, with its totals, fires by year and month, a map of its fires and the full fire list. Click a department name anywhere on the site to open it
