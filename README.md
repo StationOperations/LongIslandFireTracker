@@ -31,8 +31,8 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 - `map-geo.json`, `roads/` — outlines and roads drawn behind the pins
 - `tools/build-locations.py` — rebuilds the pin map files from Census road files. `tools/location-fixes.json` holds hand fixes and `tools/location-report.csv` lists how every street was matched
 - `logos/` — department patches
-- `stationops-mark.svg` — the StationOps shield, used as the tracker logo in the menu, phone header and loading screen. Use the file as it is; don't redraw it
-- `favicon.svg`, `favicon-32.png` — the small version of the shield for the browser tab
+- `firetracker-mark.svg` — the FireTracker logo (the StationOps flame inside a dial), used in the menu, phone header and loading screen
+- `favicon.svg`, `favicon-32.png` — the small version of the logo for the browser tab, with heavier marks and no ring
 - `stationops-tagline-on-dark.svg`, `stationops-tagline-on-light.svg` — StationOps logo with its tagline, for the night and day themes
 - `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` — home screen icon and name
 

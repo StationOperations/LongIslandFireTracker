@@ -14,7 +14,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ## [v3.1.1] — 2026-12-26
 
-- The logo is now the full StationOps shield in the menu, phone header, loading screen and browser tab. The Home Screen icon is the orange flame again
+- New FireTracker logo in the menu, phone header, loading screen and browser tab: the StationOps flame inside a dial. The Home Screen icon is the orange flame again
+- The county switcher is a new map of Long Island, drawn from the real coastline, with both forks, Shelter Island and the barrier beach
+- The menu, top bar and phone tab bar are navy on both themes, and night cards are dark slate, like the StationOps app
+- Charts fill their cards, bars are solid colors, and the up-and-down grid lines are gone
 - Unfinished months, the year in progress, battalion names, averages and up/down numbers are easier to read, mostly on the day theme
 - Each battalion and division has its own clear line and bar color, with a color key beside its name in the table. Dashed lines mark the ones past the eighth
 - Charts follow the day and night themes. Fixed the Compare charts going blank after switching themes
