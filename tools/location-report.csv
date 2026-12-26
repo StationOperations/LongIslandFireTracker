@@ -201,6 +201,7 @@ nassau,200 Baldwin,Kenneth Ave.,1,yes,exact,Kenneth Ave,40.66935,-73.61763,0
 nassau,200 Baldwin,Kings Pkwy.,1,yes,exact,Kings Pkwy,40.67226,-73.60649,0
 nassau,200 Baldwin,Lincoln Ave.,2,yes,exact,Lincoln Ave,40.66141,-73.60554,0
 nassau,200 Baldwin,Lorenz Ave.,1,yes,exact,Lorenz Ave,40.6621,-73.60544,0
+nassau,200 Baldwin,Lydia Place,1,yes,exact,Lydia Pl,40.63104,-73.60212,0
 nassau,200 Baldwin,Marie Ave.,1,yes,exact,Marie Ave,40.67004,-73.61943,0
 nassau,200 Baldwin,Matheron Ave.,2,yes,exact,Matheron Ave,40.6739,-73.60638,0
 nassau,200 Baldwin,Mattison St.,1,yes,exact,Mattison St,40.67341,-73.60809,0
@@ -382,6 +383,7 @@ nassau,230 Long Beach,Florida St.,1,yes,exact,Florida St,40.58628,-73.69877,0
 nassau,230 Long Beach,Franklin Blvd.,1,yes,exact,Franklin Blvd,40.58885,-73.64961,0
 nassau,230 Long Beach,Harding Ave.,1,yes,exact,Harding Ave,40.58636,-73.63927,0
 nassau,230 Long Beach,Kentucky St.,1,yes,exact,Kentucky St,40.58628,-73.69764,0
+nassau,230 Long Beach,Lincoln Blvd.,1,yes,exact,Lincoln Blvd,40.58884,-73.65248,0
 nassau,230 Long Beach,Lindell Blvd.,1,yes,exact,Lindell Blvd,40.58818,-73.68128,0
 nassau,230 Long Beach,Long Beach Blvd. (Cruzada Evangelica Misionera Church),1,yes,exact,Long Beach Blvd,40.59066,-73.65789,0
 nassau,230 Long Beach,Louisiana St.,1,yes,exact,Louisiana St,40.58628,-73.69651,0
@@ -514,7 +516,7 @@ nassau,320 Lawrence-Cedarhurst,Broadway,3,yes,exact,Broadway,40.61775,-73.72424,
 nassau,320 Lawrence-Cedarhurst,Burnside Ave. (New York Boom Trucks),1,yes,exact,Burnside Ave,40.6238,-73.73659,128
 nassau,320 Lawrence-Cedarhurst,Causeway,1,yes,street type differs,Causeway Rd,40.60556,-73.72526,0
 nassau,320 Lawrence-Cedarhurst,Causeway (Lawrence Country Club Maitenance Building),1,yes,street type differs,Causeway Rd,40.60556,-73.72526,0
-nassau,320 Lawrence-Cedarhurst,Cedarhurst Ave.,3,yes,exact,Cedarhurst Ave,40.6227,-73.72444,0
+nassau,320 Lawrence-Cedarhurst,Cedarhurst Ave.,4,yes,exact,Cedarhurst Ave,40.6227,-73.72444,0
 nassau,320 Lawrence-Cedarhurst,Cedarhurst Ave. (Central Perk Cafe),1,yes,exact,Cedarhurst Ave,40.6227,-73.72444,0
 nassau,320 Lawrence-Cedarhurst,Central Ave.,6,yes,exact,Central Ave,40.61991,-73.72622,0
 nassau,320 Lawrence-Cedarhurst,Central Ave. (Graze Steakhouse),1,yes,exact,Central Ave,40.61991,-73.72622,0
@@ -1160,7 +1162,7 @@ nassau,620 Levittown,Old Farm Rd.,1,yes,exact,Old Farm Rd,40.73268,-73.52894,0
 nassau,620 Levittown,Orchid Rd.,1,yes,exact,Orchid Rd,40.73659,-73.52545,0
 nassau,620 Levittown,Quiet Lane,1,yes,exact,Quiet Ln,40.73839,-73.51771,0
 nassau,620 Levittown,Redpoll Lane,1,yes,exact,Redpoll Ln,40.74171,-73.52671,0
-nassau,620 Levittown,Redwing Lane,1,yes,exact,Redwing Ln,40.7392,-73.53043,0
+nassau,620 Levittown,Redwing Lane,2,yes,exact,Redwing Ln,40.7392,-73.53043,0
 nassau,620 Levittown,Ridge Lane,1,yes,exact,Ridge Ln,40.72202,-73.53186,0
 nassau,620 Levittown,Rope Lane,1,yes,exact,Rope Ln,40.72018,-73.50195,0
 nassau,620 Levittown,Saddle Lane,1,yes,exact,Saddle Ln,40.71375,-73.5225,0
@@ -1494,6 +1496,7 @@ nassau,700 Elmont,Grand St.,1,yes,exact,Grand St,40.70919,-73.68681,183
 nassau,700 Elmont,Harrison St.,2,yes,exact,Harrison St,40.70893,-73.69198,0
 nassau,700 Elmont,Hathaway Ave.,1,yes,exact,Hathaway Ave,40.70249,-73.72309,0
 nassau,700 Elmont,Healy St.,1,yes,exact,Healy St,40.70673,-73.69093,0
+nassau,700 Elmont,Heathcote Rd.,1,yes,exact,Heathcote Rd,40.70613,-73.72377,0
 nassau,700 Elmont,Hempstead Tpke.,1,yes,exact,Hempstead Tpke,40.70792,-73.70662,0
 nassau,700 Elmont,Hempstead Tpke. (Belmont Race Track Barn 60),1,yes,exact,Hempstead Tpke,40.70792,-73.70662,0
 nassau,700 Elmont,Hempstead Turnpike,1,yes,exact,Hempstead Tpke,40.70792,-73.70662,0
@@ -1998,6 +2001,7 @@ nassau,870 Manhasset-Lakeville,Joseph St.,1,yes,exact,Joseph St,40.75245,-73.695
 nassau,870 Manhasset-Lakeville,Manor Drive,2,yes,exact,Manor Dr,40.78286,-73.71286,0
 nassau,870 Manhasset-Lakeville,Meadow Woods Rd.,2,yes,exact,Meadow Woods Rd,40.77275,-73.71815,0
 nassau,870 Manhasset-Lakeville,Northern Blvd. (E Smoke & Cigar),1,yes,exact,Northern Blvd,40.79306,-73.69554,0
+nassau,870 Manhasset-Lakeville,Northern Blvd. (Lucky Dumplings),1,yes,exact,Northern Blvd,40.79306,-73.69554,0
 nassau,870 Manhasset-Lakeville,Northern Blvd. (Quaker Meeting House),1,yes,exact,Northern Blvd,40.79306,-73.69554,0
 nassau,870 Manhasset-Lakeville,Onderdonk Ave.,1,yes,exact,Onderdonk Ave,40.79566,-73.6956,0
 nassau,870 Manhasset-Lakeville,Park Ave.,1,yes,exact,Park Ave,40.80031,-73.68344,0
@@ -2141,7 +2145,7 @@ nassau,930 Hicksville,New South Rd.,2,yes,exact,New South Rd,40.76025,-73.50631,
 nassau,930 Hicksville,Nicole Court,1,yes,exact,Nicole Ct,40.75427,-73.49982,121
 nassau,930 Hicksville,North Broadway(Sakana),1,yes,exact,N Broadway,40.77548,-73.529,0
 nassau,930 Hicksville,North Fordham Rd.,1,yes,exact,N Fordham Rd,40.75204,-73.51053,0
-nassau,930 Hicksville,Notre Dame Ave.,1,yes,exact,Notre Dame Ave,40.77059,-73.52432,0
+nassau,930 Hicksville,Notre Dame Ave.,2,yes,exact,Notre Dame Ave,40.77059,-73.52432,0
 nassau,930 Hicksville,Page Drive,1,yes,exact,Page Dr,40.782,-73.51936,117
 nassau,930 Hicksville,Park Ave.,1,yes,exact,Park Ave,40.76941,-73.51809,0
 nassau,930 Hicksville,Plainview Rd.,1,yes,exact,Plainview Rd,40.76899,-73.50901,0
@@ -2582,6 +2586,7 @@ suffolk,1-5-0 East Farmingdale Fire Co.,Airport Plaza,1,no,no street with this n
 suffolk,1-5-0 East Farmingdale Fire Co.,Airport Plaza (Applebee's),1,no,no street with this name,,,,
 suffolk,1-5-0 East Farmingdale Fire Co.,Alder St. (Omni Recycling),2,yes,direction left off,S Alder St,40.73195,-73.39566,201
 suffolk,1-5-0 East Farmingdale Fire Co.,Alder Str. (Long Island Car Mall Hand Car Wash),1,yes,direction left off,S Alder St,40.73195,-73.39566,201
+suffolk,1-5-0 East Farmingdale Fire Co.,Allen Blvd.,1,yes,exact,Allen Blvd,40.71579,-73.41961,0
 suffolk,1-5-0 East Farmingdale Fire Co.,Allen Blvd. (Cruise Control Limousines),1,yes,exact,Allen Blvd,40.71579,-73.41961,0
 suffolk,1-5-0 East Farmingdale Fire Co.,Barbara Lane,1,yes,exact,Barbara Ln,40.73488,-73.43251,0
 suffolk,1-5-0 East Farmingdale Fire Co.,Broad Hollow Rd. (Curtis Wright),1,yes,exact,Broad Hollow Rd,40.7338,-73.4236,0
@@ -2811,6 +2816,7 @@ suffolk,1-9-0 West Babylon F.D.,14th St.,1,yes,exact,14th St,40.72266,-73.37753,
 suffolk,1-9-0 West Babylon F.D.,15th St.,1,yes,exact,15th St,40.72338,-73.37792,0
 suffolk,1-9-0 West Babylon F.D.,6th St.,1,yes,exact,6th St,40.71796,-73.37375,0
 suffolk,1-9-0 West Babylon F.D.,9th Ave.,1,yes,exact,9th Ave,40.72001,-73.37675,0
+suffolk,1-9-0 West Babylon F.D.,Anita Court,1,yes,exact,Anita Ct,40.71619,-73.36295,0
 suffolk,1-9-0 West Babylon F.D.,Arnold Ave.,3,yes,exact,Arnold Ave,40.70286,-73.35206,0
 suffolk,1-9-0 West Babylon F.D.,Berkshire Rd.,1,yes,exact,Berkshire Rd,40.70829,-73.34267,0
 suffolk,1-9-0 West Babylon F.D.,Ecker Ave. (Last working fire in Suffolk),1,yes,exact,Ecker Ave,40.71086,-73.35502,0
@@ -3490,6 +3496,7 @@ suffolk,3-17-0 West Islip F.D.,Peter Paul Drive,1,yes,exact,Peter Paul Dr,40.704
 suffolk,3-17-0 West Islip F.D.,Pine Ave.,1,yes,exact,Pine Ave,40.71739,-73.29651,0
 suffolk,3-17-0 West Islip F.D.,Reynolds Rd.,1,yes,exact,Reynolds Rd,40.71138,-73.29836,0
 suffolk,3-17-0 West Islip F.D.,Ruth St.,1,yes,exact,Ruth St,40.71966,-73.31058,0
+suffolk,3-17-0 West Islip F.D.,Schember Rd.,1,yes,exact,Schember Rd,40.73756,-73.29058,0
 suffolk,3-17-0 West Islip F.D.,Secatogue Lane,1,yes,exact,Secatogue Ln,40.69278,-73.29826,0
 suffolk,3-17-0 West Islip F.D.,Snedecor Ave.,1,yes,exact,Snedecor Ave,40.69297,-73.28804,0
 suffolk,3-17-0 West Islip F.D.,Southside Ave.,1,yes,exact,Southside Ave,40.72777,-73.29634,0
@@ -3519,13 +3526,13 @@ suffolk,3-2-0 Brentwood F.D.,Brentwood Rd. (Shahi Halal Gyro),1,yes,exact,Brentw
 suffolk,3-2-0 Brentwood F.D.,Brightshore Blvd.,1,yes,"exact, nearby",Brightshore Blvd,40.75761,-73.26927,1436
 suffolk,3-2-0 Brentwood F.D.,Brookdale Ave.,1,yes,"exact, nearby",Brookdale Ave,40.75465,-73.29829,1639
 suffolk,3-2-0 Brentwood F.D.,Bruce Lane,1,yes,exact,Bruce Ln,40.76458,-73.24377,0
-suffolk,3-2-0 Brentwood F.D.,Candlewood Rd.,1,yes,exact,Candlewood Rd,40.76313,-73.24614,0
+suffolk,3-2-0 Brentwood F.D.,Candlewood Rd.,2,yes,exact,Candlewood Rd,40.76313,-73.24614,0
 suffolk,3-2-0 Brentwood F.D.,Cedar Drive,1,no,could be more than one street,,,,
 suffolk,3-2-0 Brentwood F.D.,Central Blvd.,1,yes,exact,Central Blvd,40.7716,-73.27657,194
 suffolk,3-2-0 Brentwood F.D.,Chapel Hill Drive,1,yes,exact,Chapel Hill Dr,40.79697,-73.25927,0
 suffolk,3-2-0 Brentwood F.D.,Claremont Ave.,1,yes,exact,Claremont Ave,40.76584,-73.25738,127
 suffolk,3-2-0 Brentwood F.D.,Clarissa Rd.,1,no,no street with this name,,,,
-suffolk,3-2-0 Brentwood F.D.,Claywood Drive,1,yes,exact,Claywood Dr,40.77056,-73.23194,0
+suffolk,3-2-0 Brentwood F.D.,Claywood Drive,2,yes,exact,Claywood Dr,40.77056,-73.23194,0
 suffolk,3-2-0 Brentwood F.D.,Cleveland Ave.,1,yes,exact,Cleveland Ave,40.7695,-73.28817,139
 suffolk,3-2-0 Brentwood F.D.,Cleveland St.,1,yes,exact,Cleveland St,40.7857,-73.24825,0
 suffolk,3-2-0 Brentwood F.D.,Cocoanut St.,1,yes,exact,Cocoanut St,40.76993,-73.21331,0
@@ -4114,7 +4121,7 @@ suffolk,5-12-0 Mastic F.D.,Biltmore Drive,2,yes,"exact, nearby",Biltmore Dr,40.7
 suffolk,5-12-0 Mastic F.D.,Bonny Drive,1,yes,exact,Bonny Dr,40.8058,-72.85464,0
 suffolk,5-12-0 Mastic F.D.,Boonar St.,1,yes,exact,Boonar St,40.80794,-72.85095,0
 suffolk,5-12-0 Mastic F.D.,Broadway,1,yes,exact,Broadway,40.81048,-72.8429,0
-suffolk,5-12-0 Mastic F.D.,Clinton Ave.,2,yes,exact,Clinton Ave,40.80331,-72.84866,0
+suffolk,5-12-0 Mastic F.D.,Clinton Ave.,3,yes,exact,Clinton Ave,40.80331,-72.84866,0
 suffolk,5-12-0 Mastic F.D.,Coventry Ave.,1,yes,exact,Coventry Ave,40.79176,-72.83794,0
 suffolk,5-12-0 Mastic F.D.,Cumberland St.,1,yes,exact,Cumberland St,40.79572,-72.8467,0
 suffolk,5-12-0 Mastic F.D.,Cypress Drive,1,yes,"exact, nearby",Cypress Dr,40.7798,-72.84619,859
@@ -4937,6 +4944,7 @@ suffolk,5A-6-0 Sound Beach F.D.,Halesite Drive,1,yes,exact,Halesite Dr,40.95385,
 suffolk,5A-6-0 Sound Beach F.D.,Lloyd Rd.,1,yes,exact,Lloyd Rd,40.96061,-72.98307,0
 suffolk,5A-6-0 Sound Beach F.D.,Manhasset Rd.,1,yes,exact,Manhasset Rd,40.9544,-72.96161,53
 suffolk,5A-6-0 Sound Beach F.D.,New York Ave.,1,yes,exact,New York Ave,40.95371,-72.97627,0
+suffolk,5A-6-0 Sound Beach F.D.,Norwich Rd.,1,yes,exact,Norwich Rd,40.9547,-72.96908,0
 suffolk,5A-6-0 Sound Beach F.D.,Tangier Drive,1,yes,exact,Tangier Dr,40.95558,-72.9833,0
 suffolk,5A-6-0 Sound Beach F.D.,Tyler Ave.,1,yes,exact,Tyler Ave,40.94911,-72.97089,0
 suffolk,5A-6-0 Sound Beach F.D.,Woodhaven Drive,1,yes,exact,Woodhaven Dr,40.95401,-72.96687,0
@@ -5294,6 +5302,7 @@ suffolk,7-8-0 Westhampton Beach F.D.,Oneck Rd.,1,yes,exact,Oneck Rd,40.80648,-72
 suffolk,7-8-0 Westhampton Beach F.D.,Pleasant Ave.,1,yes,exact,Pleasant Ave,40.80983,-72.66835,0
 suffolk,7-8-0 Westhampton Beach F.D.,Potunk Lane,1,yes,exact,Potunk Ln,40.80962,-72.64715,0
 suffolk,7-8-0 Westhampton Beach F.D.,Quantuck Bay Lane,1,yes,"exact, nearby",Quantuck Bay Ln,40.82545,-72.62075,853
+suffolk,7-8-0 Westhampton Beach F.D.,Quarter Court,1,yes,exact,Quarter Ct Exd,40.81945,-72.67616,0
 suffolk,7-8-0 Westhampton Beach F.D.,South Rd.,1,yes,exact,South Rd,40.81362,-72.66075,0
 suffolk,7-8-0 Westhampton Beach F.D.,Stacy Drive,1,yes,exact,Stacy Dr,40.79891,-72.65014,0
 suffolk,7-9-0 Flanders F.D.,Alissa Lane,1,yes,exact,Alissa Ln,40.87776,-72.61913,0
