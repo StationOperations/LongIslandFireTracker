@@ -1,0 +1,563 @@
+{
+ "nassau": {
+  "120 Floral Park": {
+   "Roger Place": "Rogers Place",
+   "Webster Ave.": "Webster St."
+  },
+  "150 Garden City Park": {
+   "Country Court House Rd.": "County Courthouse Rd."
+  },
+  "160 Mineola": {
+   "Burkhardt Ave.": "Burkhard Ave.",
+   "Arlington Rd.": "Arlington St."
+  },
+  "180 South Floral Park": {
+   "Marguriete Ave.": "Marguerite Ave."
+  },
+  "200 Baldwin": {
+   "Mckinley St.": "McKinley St.",
+   "Berkley Ave.": "Berkeley Ave."
+  },
+  "210 Freeport": {
+   "Charlock Place": "Charlick Place",
+   "Randell Ave.": "Randall Ave.",
+   "Sportsman Ave.": "Sportsmans Ave.",
+   "S. Long Beach Rd.": "S. Long Beach Ave.",
+   "Guy Lombardo Blvd.": "Guy Lombardo Ave.",
+   "Archer Ave.": "Archer St.",
+   "N. Bayview St.": "N. Bayview Ave.",
+   "Frederick St.": "Frederick Ave.",
+   "N. Long Beach Rd.": "N. Long Beach Ave.",
+   "South Long Beach Rd.": "South Long Beach Ave."
+  },
+  "220 Island Park": {
+   "Mckinley Ave.": "McKinley Ave.",
+   "Osten Rd.": "Ostend Rd.",
+   "Petit Place (Jordan's Lobster Farms)": "Pettit Place (Jordan's Lobster Farms)"
+  },
+  "240 Oceanside": {
+   "Southward Ave.": "Southard Ave."
+  },
+  "250 Point Lookout-Lido": {
+   "Royal St.": "Royat St."
+  },
+  "300 Hewlett": {
+   "Fkanders Drive": "Flanders Drive"
+  },
+  "310 Inwood": {
+   "Almeda St.": "Alameda St.",
+   "Russel Place": "Russell Place"
+  },
+  "340 Valley Stream": {
+   "Ligget Rd.": "Liggett Rd.",
+   "Lumberson St.": "Lamberson St.",
+   "Molynauex Ave.": "Molyneaux Rd.",
+   "Ronsan Lane": "Ronson Lane"
+  },
+  "410 Lakeview": {
+   "Cunard Blvd.": "Junard Blvd.",
+   "Ronkoknoma Ave.": "Ronkonkoma Ave."
+  },
+  "430 Malverne": {
+   "Scnrcliffe Drive": "Scarcliffe Drive",
+   "Edwards St.": "Edward St."
+  },
+  "440 Rockville Centre": {
+   "West Seman Ave.": "West Seaman Ave."
+  },
+  "500 Bayville": {
+   "Center Island Rd.": "Centre Island Rd.",
+   "Hillary Drive": "Hilary Drive"
+  },
+  "510 East Norwich": {
+   "Serentie Lane": "Serenite Lane"
+  },
+  "520 Glen Cove": {
+   "Mcloughlin St.": "McLoughlin St.",
+   "Stephan Oval": "Stephen Oval",
+   "Edwards St.": "Edwards Lane"
+  },
+  "530 Glenwood": {
+   "Simomson Rd.": "Simonson Rd."
+  },
+  "550 Oyster Bay/Atlantic Steamer": {
+   "Kellog St.": "Kellogg St."
+  },
+  "560 Roslyn Rescue/590 Roslyn Highlands": {
+   "Deepwoods Rd.": "Deepwood Rd.",
+   "Edwards Ave. (Chalet Apartments)": "Edwards St. (Chalet Apartments)"
+  },
+  "580 Syosset": {
+   "Babara Drive": "Barbara Drive",
+   "Covent Rd. (Mercy First School)": "Convent Rd. (Mercy First School)",
+   "Russel Park Rd.": "Russell Park Rd.",
+   "Jan Place": "Jan Lane"
+  },
+  "700 Elmont": {
+   "Catherin Court": "Catherine Court",
+   "Froelich Place": "Froehlich Place",
+   "Garvin Blvd.": "Gavrin Blvd.",
+   "Hommel St.": "Hommell St.",
+   "Honeywell Ave.": "Hunnewell Ave.",
+   "Landsford Drive": "Landford Drive",
+   "Marshal St.": "Marshall St.",
+   "Mecham Ave.": "Meacham Ave.",
+   "Nort Central Ave.": "North Central Ave.",
+   "Schenk Blvd.": "Schenck Blvd.",
+   "Sewanne Ave.": "Sewanee Ave.",
+   "South Hommel St.": "South Hommell St.",
+   "Wingate Drive East": "Wyngate Drive East",
+   "Madison Ave.": "Madison St.",
+   "Doherty St.": "Doherty Ave.",
+   "Bauer Ave.": "Bauer St."
+  },
+  "710 Franklin Square & Munson": {
+   "Ferndale St.": "Fendale St.",
+   "Fendale Ave.": "Fendale St.",
+   "Barnes Ave.": "Barnes St."
+  },
+  "720 Hempstead": {
+   "Albermarle Ave.": "Albemarle Ave.",
+   "Blempton Place": "Blemton Place",
+   "Chamberlin St.": "Chamberlain St.",
+   "Elk St..": "Elk St.",
+   "Miriam St.": "Meriam St.",
+   "Thorn Ave.": "Thorne Ave.",
+   "West Grahm Ave.": "West Graham Ave.",
+   "Fulton St.(Vacant Payless)": "Fulton Ave. (Vacant Payless)",
+   "Covert Ave.": "Covert St.",
+   "Fulton St.": "Fulton Ave."
+  },
+  "730 Roosevelt": {
+   "Margret Drive": "Margaret Drive",
+   "West Centenial Ave.": "West Centennial Ave."
+  },
+  "760 West Hempstead": {
+   "Berry Hill Court": "Berryhill Court",
+   "Maplewood Ave.": "Maplewood St."
+  },
+  "820 Great Neck Alert": {
+   "Phrasant Run": "Pheasant Run"
+  },
+  "830 Great Neck Vigilant": {
+   "Eliot Rd.": "Elliot Rd.",
+   "North Clove Drive": "North Clover Drive",
+   "Pierce Place": "Pearce Place",
+   "Raleigh Rd.": "Arleigh Rd."
+  },
+  "870 Manhasset-Lakeville": {
+   "Community Dirve (North Shore University Hospital)": "Community Drive (North Shore University Hospital)",
+   "Meadow Wood Rd.": "Meadow Woods Rd.",
+   "Palindrome Rd. (Law Office of Marchese & Maynard)": "Plandome Rd. (Law Office of Marchese & Maynard)",
+   "Rose St.": "Rose Lane"
+  },
+  "910 Carle Place": {
+   "Aspinall St.": "Aspinwall St.",
+   "Burt Ave. (Handled by Standby Units From 140, 930,)": "Bert Ave. (Handled by Standby Units From 140, 930,)",
+   "Earle St.": "Earl St."
+  },
+  "930 Hicksville": {
+   "Garner Ave.": "Gardner Ave.",
+   "Pollock Place": "Pollok Place",
+   "Robbin Court": "Robin Court",
+   "South Oyster Rd. (Days Inn)": "South Oyster Bay Rd. (Days Inn)",
+   "Thurman Ave.": "Thorman Ave.",
+   "W. Nicolai St.": "W. Nicholai St.",
+   "West Nicolai St.": "West Nicholai St.",
+   "Willfred Boulevard": "Wilfred Blvd."
+  },
+  "940 Jericho": {
+   "Brockville Rd.": "Brookville Rd."
+  },
+  "950 Plainview": {
+   "EtonPlace": "Eton Place",
+   "Deborah Drive": "Debora Drive"
+  },
+  "960 Westbury": {
+   "Merrilion Ave.": "Merillon Ave.",
+   "Peperidge Rd.": "Pepperidge Rd.",
+   "Storehill Rd. (SUNY Old Westbury Woodlands Hall )": "Store Hill Rd. (SUNY Old Westbury Woodlands Hall )",
+   "Whittier Ave.": "Whittier St.",
+   "Maplewood Rd.": "Maplewood Drive",
+   "Division Ave.": "Division St.",
+   "Oliver St.": "Oliver Ave."
+  },
+  "970 South Farmingdale": {
+   "Vadewater St.": "Vandewater St."
+  },
+  "230 Long Beach": {
+   "Kentucky Ave.": "Kentucky St.",
+   "East Chester Ave.": "East Chester St."
+  },
+  "620 Levittown": {
+   "Hyacinth Lane": "Hyacinth Rd."
+  },
+  "660 North Massapequa": {
+   "N. Cedar Ave.": "N. Cedar St."
+  },
+  "630 Massapequa": {
+   "St. Marks Ave.": "St. Marks Place",
+   "Eastgate Drive": "Eastgate Rd."
+  },
+  "750 Uniondale": {
+   "Cunningham Rd.": "Cunningham Ave."
+  },
+  "420 Lynbrook": {
+   "Exeter St.": "Exeter Ave."
+  },
+  "690 Wantagh": {
+   "Wagstaff Lane": "Wagstaff Drive"
+  }
+ },
+ "suffolk": {
+  "1-2-0 Babylon F.D.": {
+   "Federick Ave.": "Frederick Ave."
+  },
+  "1-4-0 Deer Park F.D.": {
+   "Carls Path (JP Express)": "Carlls Path (JP Express)",
+   "Jeffryn Blvd. West (Master Craft Finishers)": "Jefryn Blvd. West (Master Craft Finishers)"
+  },
+  "1-5-0 East Farmingdale Fire Co.": {
+   "Broadhollow Rd. (Curtis Wright)": "Broad Hollow Rd. (Curtis Wright)",
+   "Gazza Bvd. (Next Generation Modular Homes Additions Inc.)": "Gazza Blvd. (Next Generation Modular Homes Additions Inc.)",
+   "Engineers Way (Pharbest Pharmaceuticals)": "Engineers Lane (Pharbest Pharmaceuticals)"
+  },
+  "1-6-0 Lindenhurst F.D.": {
+   "N. Deleware Ave. (Lindenhurst V.F.W.)": "N. Delaware Ave. (Lindenhurst V.F.W.)"
+  },
+  "1-7-0 North Amityville Fire Co.": {
+   "Marylin Ave.": "Marilyn Ave.",
+   "Ronek Drvie": "Ronek Drive"
+  },
+  "10-1-0 Shelter Island F.D.": {
+   "Gardeners Bay Drive": "Gardiners Bay Drive",
+   "Penny Path": "Pennys Path",
+   "Quail Drive": "Quail Run"
+  },
+  "10-2-0 Shelter Island Heights F.D.": {
+   "North Menatic Rd.": "North Menantic Rd.",
+   "Nostrand Ave.": "Nostrand Pkwy."
+  },
+  "2-10-0 East Northport F.D.": {
+   "Dickenson Ave.": "Dickinson Ave.",
+   "Embark Lane": "Elmbark Lane",
+   "Meadow Mue Lane": "Meadow Rue Lane"
+  },
+  "2-11-0 Commack F.D.": {
+   "Oisego Place": "Otsego Place",
+   "Siler Pond Circle": "Silver Pond Circle",
+   "Kevin Ave.": "Kevin Rd.",
+   "Peppermint Lane": "Peppermint Rd."
+  },
+  "2-12-0 Eatons Neck F.D.": {
+   "Robbert Lennox Drive": "Robert Lennox Drive"
+  },
+  "2-2-0 Halesite F.D.": {
+   "Flowehill Rd.": "Flower Hill Rd."
+  },
+  "2-4-0 Huntington Manor F.D.": {
+   "Est Jericho Tpke. (The Shower Store)": "East Jericho Tpke. (The Shower Store)",
+   "Lindsey St.": "Lindsay St.",
+   "Manetto Hill Rd.": "Mannetto Hill Rd.",
+   "Odgen Court": "Ogden Court",
+   "Pidgeon Hill": "Pidgeon Hill Rd.",
+   "Pigeon Hill Rd.": "Pidgeon Hill Rd.",
+   "Plumbtree Lane": "Plumtree Lane",
+   "Vandran St.": "Vondran St.",
+   "Wyoming Ave.": "Wyoming Drive"
+  },
+  "2-5-0 Melville F.D.": {
+   "Broadhollow Rd.": "Broad Hollow Rd.",
+   "Courth North Drive": "Court North Drive",
+   "Ekland Rd.": "Elkland Rd."
+  },
+  "2-7-0 Greenlawn F.D.": {
+   "Amseterdam St.": "Amsterdam St.",
+   "Elbormar Drive": "Elbomar Drive",
+   "Rosamont Court": "Rosemont Court",
+   "Sinclair St.": "Sinclair Drive"
+  },
+  "2-8-0 Dix Hills F.D.": {
+   "B Wolf Hill Rd.": "Wolf Hill Rd.",
+   "Orman St.": "Ormond St.",
+   "Westminister Ave.": "Westminster Ave."
+  },
+  "2-9-0 Northport F.D.": {
+   "Anetta Ave.": "Annetta Ave."
+  },
+  "3-10-0 West Sayville F.D.": {
+   "Smithton Ave.": "Smithtown Ave.",
+   "Matthews Ave.": "Matthews Rd."
+  },
+  "3-11-0 Sayville F.D.": {
+   "Allan Drive": "Alfan Drive",
+   "Mian St. (Cafe Joelle)": "Main St. (Cafe Joelle)",
+   "Overtun Ave.": "Overton Ave.",
+   "Old Broadway": "Old Broadway Ave.",
+   "Indian Head Rd.": "Indian Head Drive"
+  },
+  "3-12-0 Bohemia F.D.": {
+   "Fredrick St.": "Frederick St.",
+   "Macarthur Ave.": "MacArthur St.",
+   "South Friedner Drive": "South Friedner Lane",
+   "MacArthur Ave.": "MacArthur St."
+  },
+  "3-13-0 Lakeland F.D.": {
+   "Artubus Court": "Arbutus Court",
+   "Easton Ave.": "Easton St."
+  },
+  "3-14-0 Bayport F.D.": {
+   "Stephan Rd.": "Stephen Rd.",
+   "Kensington Court": "Kensington Ave."
+  },
+  "3-15-0 Holbrook F.D.": {
+   "Edwill Court": "Edwil Court",
+   "Marvin Ave.": "Marvin St.",
+   "Elizabeth St.": "Elizabeth Ave.",
+   "Gogel Ave.": "Gogel St.",
+   "Clubhouse Rd.": "Clubhouse Drive"
+  },
+  "3-17-0 West Islip F.D.": {
+   "Willets Lane": "Willetts Lane",
+   "Dogwood Lane": "Dogwood Rd."
+  },
+  "3-2-0 Brentwood F.D.": {
+   "Cocanut St.": "Cocoanut St.",
+   "Hecksher Ave.": "Heckscher Ave.",
+   "Martenstein Ave.": "Martinstein Ave.",
+   "North Gardner Drive": "North Gardiner Drive",
+   "Princess St.": "Princess Ave.",
+   "New Jersey St.": "New Jersey Ave.",
+   "Lloyd St.": "Lloyd Drive",
+   "North Thompson Ave.": "North Thompson Drive"
+  },
+  "3-4-0 Islip F.D.": {
+   "Betram St.": "Bertram St.",
+   "Cormack Rd. (Slip F.D. Station 2)": "Commack Rd. (Islip F.D. Station 2)",
+   "Moffit Blvd.": "Moffitt Blvd."
+  },
+  "3-5-0 East Islip F.D.": {
+   "Huntington Lane": "Hunting Lane",
+   "Somerset Drive": "Somerset Ave.",
+   "Bellmore St.": "Bellmore Ave.",
+   "Keswick St.": "Keswick Drive"
+  },
+  "3-7-0 Central Islip F.D.": {
+   "Cocanut St.": "Cocoanut St.",
+   "Connectquot Ave.": "Connetquot Ave.",
+   "Hillard Ave.": "Hilliard Ave.",
+   "McKenney St.": "McKinney St.",
+   "Mcgowen Lane": "McGowan Lane",
+   "Pineview Ave.": "Pineview Blvd.",
+   "Leaf St.": "Leaf Ave.",
+   "Dovecote Rd.": "Dovecote Lane"
+  },
+  "4-1-0 Kings Park F.D.": {
+   "Phylis Court": "Phyllis Court",
+   "Rocelle Lane": "Rochelle Lane",
+   "Laurel Drive": "Laurel Rd."
+  },
+  "4-2-0 Smithtown F.D.": {
+   "Brookside Drive": "Brooksite Drive",
+   "Dorcester Rd.": "Dorchester Rd.",
+   "Hartcourt Ave.": "Harcourt Ave.",
+   "Branch Lane": "Branch Drive"
+  },
+  "4-4-0 Nesconset F.D.": {
+   "Smithton Blvd.": "Smithtown Blvd."
+  },
+  "5-1-0 Bellport F.D.": {
+   "Agamemmon Ave.": "Agamemnon Ave.",
+   "Fuocco Rd.": "Fuoco Rd.",
+   "Colonial Drive": "Colonial Lane"
+  },
+  "5-10-0 Hagerman F.D.": {
+   "Americas Ave.": "Americus Ave.",
+   "Bourdons Ave.": "Bourdois Ave.",
+   "La Bon Vie Drive": "La Bonne Vie Drive",
+   "La Bonne View Drive": "La Bonne Vie Drive",
+   "Naragansett Ave.": "Narragansett Ave.",
+   "South Lennox Ave.": "South Lenox Ave.",
+   "La Bonne Vie": "La Bonne Vie Drive"
+  },
+  "5-12-0 Mastic F.D.": {
+   "Abbey Lane": "Abby Lane",
+   "Bonnie Drive": "Bonny Drive",
+   "Poopsatuck Lane": "Poospatuck Lane",
+   "Poopsatuck Lane (Smoke Depot)": "Poospatuck Lane (Smoke Depot)",
+   "Stockyard Drive": "Stackyard Drive",
+   "Cumberland Ave.": "Cumberland St.",
+   "George St.": "George Drive"
+  },
+  "5-13-0 Mastic Beach F.D.": {
+   "Brenston Drive East": "Breston Drive East",
+   "Dahilia Drive": "Dahlia Drive",
+   "Manhassett Drive": "Manhasset Drive",
+   "Penwood Drive": "Pennwood Drive",
+   "Rivera Drive": "Riviera Drive"
+  },
+  "5-15-0 Middle Island F.D.": {
+   "Coram Sweezytown Rd.": "Coram Swezeytown Rd.",
+   "Oakcest Ave.": "Oakcrest Ave.",
+   "Pinewood Crescent": "Pinewoods Crescent",
+   "Sandlewood Court": "Sandalwood Court",
+   "Winterbury Drive": "Winterberry Drive"
+  },
+  "5-16-0 Manorville F.D.": {
+   "Primerose Path": "Primrose Path",
+   "Wading River Ave.": "Wading River Rd."
+  },
+  "5-18-0 Farmingville F.D.": {
+   "Horseback Rd.": "Horseblock Rd."
+  },
+  "5-19-0 Patchogue F.D.": {
+   "Ryder Ave.": "Rider Ave.",
+   "River Rd.": "River Ave."
+  },
+  "5-22-0 Ridge F.D.": {
+   "Eathen Allen Court": "Ethan Allen Court",
+   "East Margin Drive": "East Margin Rd.",
+   "Lakeside Terrace": "Lakeside Trail"
+  },
+  "5-24-0 Ronkonkoma F.D.": {
+   "Carrol Ave.": "Carroll Ave."
+  },
+  "5-25-0 Selden F.D.": {
+   "Lebel St.": "Loebel St.",
+   "Monney Pond Rd.": "Mooney Pond Rd.",
+   "Sammuels Lane": "Samuels Lane",
+   "Oakmont Lane": "Oakmont Ave.",
+   "Hawkins Ave.": "Hawkins Rd."
+  },
+  "5-3-0 Brookhaven F.D.": {
+   "Auburn Ave.": "Auborn Ave.",
+   "Carman View Drive": "Carmen View Drive"
+  },
+  "5-4-0 Center Moriches F.D.": {
+   "N. Bernstine Boulevard": "N. Bernstein Blvd."
+  },
+  "5-5-0 Centereach F.D.": {
+   "Wheller St.": "Wheeler St.",
+   "Commonwealth Drive": "Commonwealth Ave."
+  },
+  "5-6-0 Coram F.D.": {
+   "Dummond Place": "Dumond Place",
+   "Pointe Circle North": "Point Circle North",
+   "Thomas Court": "Thomas St.",
+   "Erna Lane": "Erna Drive"
+  },
+  "5-7-0 East Moriches F.D.": {
+   "Old Brockville Court": "Old Brookville Court"
+  },
+  "5-9-0 Gordon Heights F.D.": {
+   "Northfleet Lane": "Norfleet Lane"
+  },
+  "5A-1-0 Port Jefferson F.D.": {
+   "Village Wood Rd.": "Village Woods Rd."
+  },
+  "5A-2-0 Setauket F.D.": {
+   "Bennets Rd.": "Bennetts Rd."
+  },
+  "5A-3-0 Stony Brook F.D.": {
+   "Pembeook Drive": "Pembrook Drive"
+  },
+  "5A-5-0 Mount Sinai F.D.": {
+   "Flatmouth Drive": "Falmouth Drive",
+   "Grasslands Circle": "Grassland Circle",
+   "Rote 25A (Jennifer Dayna Spa Nail)": "Route 25A (Jennifer Dayna Spa Nail)"
+  },
+  "5A-6-0 Sound Beach F.D.": {
+   "Loyd Road": "Lloyd Rd."
+  },
+  "5A-7-0 Rocky Point F.D.": {
+   "Aerial Court": "Ariel Court",
+   "Rock Hill Lane": "Rock Hall Lane",
+   "Hallock Rd.": "Hallock Lane"
+  },
+  "5A-9-0 Miller Place F.D.": {
+   "Talmadge Trail": "Tallmadge Trail",
+   "Wedgwood Lane": "Wedgewood Lane",
+   "Henry Place": "Henry Ave."
+  },
+  "6-2-0 Riverhead F.D.": {
+   "Philips Lane": "Phillips Lane",
+   "Sweezey Ave.": "Sweezy Ave.",
+   "Witt Lane": "Witts Lane",
+   "Twomey Rd.": "Twomey Ave.",
+   "Bluff Rd. North": "Bluff Drive North",
+   "Deep Hole Drive": "Deep Hole Rd."
+  },
+  "7-2-0 Bridgehampton F.D.": {
+   "Little Novak Path": "Little Noyac Path",
+   "William Way": "Williams Way",
+   "Chester Ave.": "Chester St."
+  },
+  "7-3-0 Southampton F.D.": {
+   "Captians Neck Rd.": "Captains Neck Rd.",
+   "N. Sea Ed.": "North Sea Rd.",
+   "Lewis Rd.": "Lewis St."
+  },
+  "7-5-0 Hampton Bays F.D.": {
+   "Joanne Court": "Joann Court",
+   "Neptune Rd.": "Neptune Ave."
+  },
+  "7-8-0 Westhampton Beach F.D.": {
+   "Quantock Bay Lane": "Quantuck Bay Lane",
+   "North Quarter Court": "North Quarter Rd."
+  },
+  "8-3-0 Greenport F.D.": {
+   "Ludlam Place": "Ludlum Place",
+   "Bailey Drive": "Bailey Ave.",
+   "Robinson Ave.": "Robinson Rd."
+  },
+  "8-6-0 Mattituck F.D.": {
+   "Peconic Blvd.": "Peconic Bay Blvd.",
+   "Picnic Bay Blvd.": "Peconic Bay Blvd.",
+   "Westfalia Rd.": "Westphalia Rd."
+  },
+  "9-1-0 East Hampton F.D.": {
+   "Liliy Pond": "Lily Pond Lane"
+  },
+  "9-2-0 Amagansett F.D.": {
+   "Harbor Hills Lane": "Harbor Hill Lane"
+  },
+  "9-3-0 Montauk F.D.": {
+   "Gainsboro Court": "Gainesboro Court",
+   "Prospect Hill Rd.": "Prospect Hill Lane"
+  },
+  "1-3-0 Copiague F.D.": {
+   "S. Strongs Ave.": "S. Strong Ave."
+  },
+  "5-14-0 Medford F.D.": {
+   "old Medford Rd.": "Old Medford Ave.",
+   "Old Medford Rd.": "Old Medford Ave."
+  },
+  "2-3-0 Huntington F.D.": {
+   "Clinton St.": "Clinton Ave."
+  },
+  "2-1-0 Cold Spring Harbor F.D.": {
+   "Walnut Tree Rd.": "Walnut Tree Lane"
+  },
+  "7-1-0 Sag Harbor F.D.": {
+   "Hamilton St.": "Hamilton Ave.",
+   "Carlisle Ave.": "Carlisle Lane",
+   "Division Ave.": "Division St."
+  },
+  "5-8-0 Eastport F.D.": {
+   "Pleasant Valley Drive": "Pleasant Valley Rd."
+  },
+  "1-8-0 North Babylon Fire Co.": {
+   "Parkside Drive": "Parkside Lane"
+  },
+  "5-17-0 North Patchogue F.D.": {
+   "Evans St.": "Evans Ave."
+  },
+  "3-1-0 Bay Shore F.D.": {
+   "Seafield Ave.": "Seafield Lane"
+  },
+  "9-4-0 Springs F.D.": {
+   "Isle of Wight": "Isle of Wight Rd.",
+   "Fort Pond Rd.": "Fort Pond Blvd."
+  }
+ }
+}

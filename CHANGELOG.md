@@ -12,6 +12,29 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.1.0] — 2026-12-26
+
+- Every department has its own page, with its totals, fires by year and month, a map of its fires and the full fire list. Click a department name anywhere on the site to open it
+- New Every fire view on the Fire map tab: one pin per block or street in the selected county, with a number where there was more than one fire. By department still shows the shaded map
+- Pins mark the block or the middle of the street, not the exact address. House numbers are never stored on the site. Fires that can't be placed stay in the lists and are counted under the map
+- Corrected more than 300 street names in the fire lists, including misspellings and wrong endings such as St. for Ave.
+- New What's new tab at the bottom of the menu, with the main features from each update
+- Every tab and department page has its own address, so pages can be shared and bookmarked, and the Back button works
+- Titles and filters now say Battalion for Nassau and Division for Suffolk instead of Battalion/Division
+- The Fire map's Department page button now opens the department's page instead of its row in the table
+
+## [v3.0.9] — 2026-12-26
+
+- New LI Fire Tracker logo: the StationOps flame in a map pin, used in the sidebar, tablet and phone header, browser tab and home screen icons
+- Restyled both themes with the StationOps colors: navy surfaces, red accents and red map shading
+- Changed fonts to Barlow, Barlow Condensed and JetBrains Mono for numbers
+- Removed 15 fires that were listed twice, so some past totals are lower: Nassau by 1 (2020) and Suffolk by 14 (2017: 2, 2018: 3, 2019: 1, 2020: 1, 2021: 1, 2022: 2, 2023: 4)
+- Filled in three unknown days
+- The data note and README now say that address numbers are left out
+- Removed the author name from the footer
+- Changed "In collaboration with" to "Powered by" above the StationOps logo
+- Fixed three wrong or missing streets, removed stray text and corrected 42 garbled names
+
 ## [v3.0.8] — 2026-12-22
 
 - Reworded the note on fire lists that are missing some fires. It now reads "2 of 3 fires have details"
